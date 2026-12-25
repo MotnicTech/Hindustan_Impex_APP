@@ -1,0 +1,15 @@
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/CMakeFiles/appmodules.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/CMakeFiles/edit_cache.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/CMakeFiles/rebuild_cache.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/AsyncStorageSpec_autolinked_build/CMakeFiles/react_codegen_AsyncStorageSpec.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/AsyncStorageSpec_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/AsyncStorageSpec_autolinked_build/CMakeFiles/rebuild_cache.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/rnsvg_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/rnsvg_autolinked_build/CMakeFiles/rebuild_cache.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/RNCWebViewSpec_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/priyankpatel/Desktop/Hindustan-Impex/Hindustan-Impex/APP/android/app/.cxx/RelWithDebInfo/6y711p31/x86_64/RNCWebViewSpec_autolinked_build/CMakeFiles/rebuild_cache.dir

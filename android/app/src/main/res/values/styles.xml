@@ -1,0 +1,15 @@
+<resources>
+
+    <!-- Base application theme matching Hindustan Impex #1C1F23 + White + #C26A2B -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#1C1F23</item>
+        <item name="colorPrimaryDark">#1C1F23</item>
+        <item name="colorAccent">#C26A2B</item>
+        <item name="android:statusBarColor">#F7F8F9</item>
+        <item name="android:navigationBarColor">#F7F8F9</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#F7F8F9</item>
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+    </style>
+
+</resources>

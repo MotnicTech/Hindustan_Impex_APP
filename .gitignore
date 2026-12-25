@@ -1,0 +1,10 @@
+node_modules/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/debug.keystore
+android/app/release.keystore
+android/app/hindustanimpex-upload-key.jks
+android/release-signing.properties
+.DS_Store
